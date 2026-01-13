@@ -1,5 +1,6 @@
 import { Metadata } from "next"
 import { GlobalStateProvider } from "src/contexts/GlobalStateContext"
+import FuturisticBackground from "../components/animation/FuturisticBackground"
 
 export const metadata: Metadata = {
     title: 'YUSHI YAMAMOTO | Portfolio',
@@ -14,6 +15,7 @@ export default function RootLayout({
     return (
         <html lang="ja">
             <body>
+                <FuturisticBackground />
                 <GlobalStateProvider >
                     <div id="root">{children}</div>
                 </GlobalStateProvider>

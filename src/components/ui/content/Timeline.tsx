@@ -1,10 +1,10 @@
-import BounceIn from "../../animation/BounceIn";
 import timelineData from 'public/data/timeline.json';
 import Tag from "./Tag";
+import ScrollReveal from "../../animation/ScrollReveal";
 
 export default function Timeline() {
   return (
-    <BounceIn delay={0.4}>
+    <ScrollReveal width="100%" direction="down" delay={0.4}>
       <div className="desktop:text-xl">
 
         {timelineData.map((item, index) => <div key={"W" + index} className="flex">
@@ -25,5 +25,5 @@ export default function Timeline() {
             </ul>
           </div>
         </div>)}
-      </div></BounceIn>);
+      </div></ScrollReveal>);
 }
