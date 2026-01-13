@@ -54,7 +54,7 @@ export default function ContactBtn({ title, index = 3 }: { title: string; index?
 
                 {/* アイコン */}
                 <motion.span
-                    className="relative z-10"
+                    className="relative z-10 text-white"
                     whileHover={{
                         rotate: [0, -10, 10, -10, 0],
                         transition: {
@@ -68,7 +68,7 @@ export default function ContactBtn({ title, index = 3 }: { title: string; index?
                 </motion.span>
 
                 {/* テキスト */}
-                <span className="relative z-10 pb-1">{title}</span>
+                <span className="relative z-10 pb-1 text-white">{title}</span>
             </motion.div>
         </motion.button>
     );
