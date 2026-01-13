@@ -1,4 +1,3 @@
-import ContactBtn from "../ui/navigation/menu/elements/ContactBtn";
 import Service from "../ui/content/Service";
 import ScrollReveal from "../animation/ScrollReveal";
 
@@ -22,7 +21,5 @@ export default function Services() {
         <Service hl="SEO・パフォーマンス最適化" desc="検索エンジン可読性の向上とCore Web Vitals対策による表示速度の高速化。ユーザー体験を損なわず、オーガニック検索からの流入最大化を支援します。" img="/icons/SEO_Icon.svg" />
       </ScrollReveal>
     </div>
-    <p className="desktop:text-[40px] mobile:text-[24px] font-bold my-4 text-center">お気軽にご連絡ください</p>
-    <ContactBtn title={"Contact Us"} />
   </div>);
 }
