@@ -3,9 +3,9 @@ import ContactBtn from './ContactBtn';
 
 export default function Menu() {
     return (<>
-        <MenuItem title={"Services"} />
-        <MenuItem title={"Work"} />
         <MenuItem title={"About"} />
-        <ContactBtn title={"お問い合わせ"} />
+        <MenuItem title={"Work"} />
+        <MenuItem title={"Services"} />
+        <ContactBtn title={"Contact Us"} />
     </>);
 }
